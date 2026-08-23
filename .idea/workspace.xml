@@ -4,7 +4,11 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f83621fc-22f5-4eb5-85ef-409a74546af4" name="Changes" comment="" />
+    <list default="true" id="f83621fc-22f5-4eb5-85ef-409a74546af4" name="Changes" comment="init commit to make an app">
+      <change beforePath="$PROJECT_DIR$/.env.example" beforeDir="false" afterPath="$PROJECT_DIR$/.env.example" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/config/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/config/settings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docker-compose.yml" beforeDir="false" afterPath="$PROJECT_DIR$/docker-compose.yml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -24,6 +28,11 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="McpProjectServerCommands">
@@ -34,21 +43,21 @@
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000000008608614" />
-      <entry key="S5" value="1.0002365774194302" />
-      <entry key="S10" value="1.0153810734160582" />
-      <entry key="S30" value="1.2486923030024342" />
-      <entry key="S60" value="1.499234247159855" />
-      <entry key="M2" value="1.7528703424004042" />
-      <entry key="M5" value="2.5807020657353434" />
-      <entry key="M10" value="3.945919902647802" />
-      <entry key="M15" value="5.1360856990625985" />
-      <entry key="M30" value="8.738201213916863" />
-      <entry key="H1" value="14.8071055676351" />
-      <entry key="H2" value="21.32665344764811" />
-      <entry key="H4" value="26.29565455447893" />
-      <entry key="D1" value="31.736125345259453" />
-      <entry key="W1" value="32.81545831266443" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000608739406" />
+      <entry key="S10" value="1.0002467264488923" />
+      <entry key="S30" value="1.0630107579682253" />
+      <entry key="S60" value="1.3401288306150394" />
+      <entry key="M2" value="3.105340570882443" />
+      <entry key="M5" value="11.105686100135038" />
+      <entry key="M10" value="19.34085312298763" />
+      <entry key="M15" value="23.946650981799714" />
+      <entry key="M30" value="31.6998167441493" />
+      <entry key="H1" value="40.31794280027783" />
+      <entry key="H2" value="48.58507106037382" />
+      <entry key="H4" value="54.7367583978214" />
+      <entry key="D1" value="61.44196350108351" />
+      <entry key="W1" value="62.77246039143346" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -70,23 +79,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9526379980439373" />
-      <entry key="MS500" value="0.9903428719330246" />
-      <entry key="S2" value="0.9975769261193694" />
-      <entry key="S5" value="0.9992659870349234" />
-      <entry key="S10" value="1.0148746801592132" />
-      <entry key="S30" value="1.2484156877105828" />
-      <entry key="S60" value="1.4990368258320474" />
-      <entry key="M2" value="1.752690316197952" />
-      <entry key="M5" value="2.5803088439902604" />
-      <entry key="M10" value="3.945476536141438" />
-      <entry key="M15" value="5.135690235043722" />
-      <entry key="M30" value="8.737915947430544" />
-      <entry key="H1" value="14.806895094101447" />
-      <entry key="H2" value="21.326502583105583" />
-      <entry key="H4" value="26.295558657283358" />
-      <entry key="D1" value="31.736105187362813" />
-      <entry key="W1" value="32.81545530754297" />
+      <entry key="MS100" value="4.0097065699277594E-7" />
+      <entry key="MS500" value="0.05255602595335716" />
+      <entry key="S2" value="0.47880164034928685" />
+      <entry key="S5" value="0.744838792291999" />
+      <entry key="S10" value="0.8632868356171922" />
+      <entry key="S30" value="1.01507399329902" />
+      <entry key="S60" value="1.315825383253902" />
+      <entry key="M2" value="3.0930517195121277" />
+      <entry key="M5" value="11.100597887416313" />
+      <entry key="M10" value="19.338113736567294" />
+      <entry key="M15" value="23.94471403416071" />
+      <entry key="M30" value="31.698738457036782" />
+      <entry key="H1" value="40.31732649734455" />
+      <entry key="H2" value="48.58471323176057" />
+      <entry key="H4" value="54.7365571035572" />
+      <entry key="D1" value="61.44192533158099" />
+      <entry key="W1" value="62.772454798722556" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
@@ -105,7 +114,7 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
+    "git-widget-placeholder": "homework5-monitoring",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
@@ -149,11 +158,24 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1787470925791</updated>
-      <workItem from="1787470926932" duration="6981000" />
+      <workItem from="1787470926932" duration="7987000" />
     </task>
+    <task id="LOCAL-00001" summary="init commit to make an app">
+      <option name="closed" value="true" />
+      <created>1787482945168</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1787482945168</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="init commit to make an app" />
+    <option name="LAST_COMMIT_MESSAGE" value="init commit to make an app" />
   </component>
 </project>

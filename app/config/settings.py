@@ -19,7 +19,7 @@ class Settings(BaseSettings):
     )
 
     kafka_bootstrap_servers: str = Field(default="localhost:29092", alias="KAFKA_BOOTSTRAP_SERVERS")
-    kafka_topic: str = Field(default="ticket-purchases", alias="KAFKA_TOPIC")
+    kafka_topic: str = Field(default="ticket.purchases", alias="KAFKA_TOPIC")
 
 
 @lru_cache
