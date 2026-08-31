@@ -4,14 +4,26 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f83621fc-22f5-4eb5-85ef-409a74546af4" name="Changes" comment="" />
+    <list default="true" id="f83621fc-22f5-4eb5-85ef-409a74546af4" name="Changes" comment="aggregator for monitoring">
+      <change beforePath="$PROJECT_DIR$/app/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/api/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/api/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/api/router.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/api/router.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/config/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/config/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/database/repository.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/database/repository.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/lifespan_tasks/payment_activity_ws_worker.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/lifespan_tasks/payment_activity_ws_worker.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/lifespan_tasks/purchase_event_consumer.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/lifespan_tasks/purchase_event_consumer.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/queues/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/queues/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/schemas/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/schemas/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/websocket/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/websocket/__init__.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="11" />
+    <option name="cachedIndexableFilesCount" value="27" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="FileTemplateManagerImpl">
@@ -24,6 +36,11 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="McpProjectServerCommands">
@@ -32,61 +49,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000000008608614" />
-      <entry key="S5" value="1.0002365774194302" />
-      <entry key="S10" value="1.0153810734160582" />
-      <entry key="S30" value="1.2486923030024342" />
-      <entry key="S60" value="1.499234247159855" />
-      <entry key="M2" value="1.7528703424004042" />
-      <entry key="M5" value="2.5807020657353434" />
-      <entry key="M10" value="3.945919902647802" />
-      <entry key="M15" value="5.1360856990625985" />
-      <entry key="M30" value="8.738201213916863" />
-      <entry key="H1" value="14.8071055676351" />
-      <entry key="H2" value="21.32665344764811" />
-      <entry key="H4" value="26.29565455447893" />
-      <entry key="D1" value="31.736125345259453" />
-      <entry key="W1" value="32.81545831266443" />
+      <entry key="MS100" value="1.0000026477663622" />
+      <entry key="MS500" value="1.1343777233607393" />
+      <entry key="S2" value="2.6009799892439016" />
+      <entry key="S5" value="4.051736180849598" />
+      <entry key="S10" value="4.878279923653097" />
+      <entry key="S30" value="5.586424146211549" />
+      <entry key="S60" value="5.787743866579227" />
+      <entry key="M2" value="5.892463179817103" />
+      <entry key="M5" value="5.956641675684904" />
+      <entry key="M10" value="5.978263107116843" />
+      <entry key="M15" value="5.98549587436341" />
+      <entry key="M30" value="5.992741496634841" />
+      <entry key="H1" value="5.99636913654919" />
+      <entry key="H2" value="5.998184290611791" />
+      <entry key="H4" value="6.000154690697116" />
+      <entry key="D1" value="8.50568428947376" />
+      <entry key="W1" value="54.343421438379416" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
       <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="S10" value="2.76827738550082E-174" />
+      <entry key="S30" value="1.4041166900948797E-58" />
+      <entry key="S60" value="1.1849542987368246E-29" />
+      <entry key="M2" value="3.442316514698822E-15" />
+      <entry key="M5" value="1.6396091005038522E-6" />
+      <entry key="M10" value="0.0012804722177789927" />
+      <entry key="M15" value="0.011791800059354757" />
+      <entry key="M30" value="0.10859005506654264" />
+      <entry key="H1" value="0.3295300518413194" />
+      <entry key="H2" value="0.5740470815545704" />
+      <entry key="H4" value="0.7576589480462633" />
+      <entry key="D1" value="0.9547997415513857" />
+      <entry key="W1" value="0.9934141175860369" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9526379980439373" />
-      <entry key="MS500" value="0.9903428719330246" />
-      <entry key="S2" value="0.9975769261193694" />
-      <entry key="S5" value="0.9992659870349234" />
-      <entry key="S10" value="1.0148746801592132" />
-      <entry key="S30" value="1.2484156877105828" />
-      <entry key="S60" value="1.4990368258320474" />
-      <entry key="M2" value="1.752690316197952" />
-      <entry key="M5" value="2.5803088439902604" />
-      <entry key="M10" value="3.945476536141438" />
-      <entry key="M15" value="5.135690235043722" />
-      <entry key="M30" value="8.737915947430544" />
-      <entry key="H1" value="14.806895094101447" />
-      <entry key="H2" value="21.326502583105583" />
-      <entry key="H4" value="26.295558657283358" />
-      <entry key="D1" value="31.736105187362813" />
-      <entry key="W1" value="32.81545530754297" />
+      <entry key="MS100" value="0.9659388698782345" />
+      <entry key="MS500" value="1.1265152201128767" />
+      <entry key="S2" value="2.5963760327666416" />
+      <entry key="S5" value="4.048722023312393" />
+      <entry key="S10" value="4.876419047053451" />
+      <entry key="S30" value="5.585700115626982" />
+      <entry key="S60" value="5.78736691425234" />
+      <entry key="M2" value="5.8922708035784765" />
+      <entry key="M5" value="5.956565403323612" />
+      <entry key="M10" value="5.979503135808844" />
+      <entry key="M15" value="5.997253408685248" />
+      <entry key="M30" value="6.101280932690846" />
+      <entry key="H1" value="6.325835675140181" />
+      <entry key="H2" value="6.572178475385772" />
+      <entry key="H4" value="6.757779252253824" />
+      <entry key="D1" value="9.460476499221043" />
+      <entry key="W1" value="55.33683179226899" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
@@ -105,7 +122,7 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
+    "git-widget-placeholder": "homework5-monitoring",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
@@ -149,11 +166,41 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1787470925791</updated>
-      <workItem from="1787470926932" duration="6981000" />
+      <workItem from="1787470926932" duration="29821000" />
     </task>
+    <task id="LOCAL-00001" summary="init commit to make an app">
+      <option name="closed" value="true" />
+      <created>1787482945168</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1787482945168</updated>
+    </task>
+    <task id="LOCAL-00002" summary="init commit to make an app">
+      <option name="closed" value="true" />
+      <created>1787483940874</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1787483940874</updated>
+    </task>
+    <task id="LOCAL-00003" summary="aggregator for monitoring">
+      <option name="closed" value="true" />
+      <created>1788191500750</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1788191500750</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="init commit to make an app" />
+    <MESSAGE value="aggregator for monitoring" />
+    <option name="LAST_COMMIT_MESSAGE" value="aggregator for monitoring" />
   </component>
 </project>

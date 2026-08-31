@@ -1,6 +1,10 @@
-from __future__ import annotations
+from collections.abc import Sequence
+from uuid import UUID
 
 from sqlalchemy.ext.asyncio import AsyncSession
+
+from app.database.models import EventPaymentActivity
+from app.schemas.payments import EventPaymentActivityAggregate
 
 
 class BaseRepository:
@@ -8,4 +12,16 @@ class BaseRepository:
         self.session = session
 
 
-__all__ = ["BaseRepository"]
+class EventPaymentActivityRepository(BaseRepository):
+    async def insert_batch(
+        self,
+        batch_id: UUID,
+        items: Sequence[EventPaymentActivityAggregate],
+    ) -> None:
+        if not items:
+            return
+
+        self.session.add_all(
+            EventPaymentActivity(batch_id=batch_id, **item.model_dump())
+            for item in items
+        )
