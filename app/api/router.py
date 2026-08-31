@@ -1,13 +1,21 @@
-from __future__ import annotations
+from fastapi import APIRouter, WebSocket, WebSocketDisconnect
+from app.config.settings import settings
+from app.websocket import payment_activity_websocket_manager
 
-from fastapi import APIRouter
-
-from app.api.routes.health import router as health_router
 
 api_router = APIRouter()
-api_router.include_router(health_router, tags=["health"])
 
 
-@api_router.get("/")
-async def root() -> dict[str, str]:
-    return {"service": "placard-monitoring", "status": "ok"}
+@api_router.get("/health", tags=["health"])
+async def healthcheck() -> dict[str, str]:
+    return {"status": "ok", "service": settings.app_name}
+
+
+@api_router.websocket("/ws/payments")
+async def payment_activity(websocket: WebSocket) -> None:
+    await payment_activity_websocket_manager.connect(websocket)
+    try:
+        while True:
+            await websocket.receive_text()
+    except WebSocketDisconnect:
+        payment_activity_websocket_manager.disconnect(websocket)

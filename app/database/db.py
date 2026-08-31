@@ -11,6 +11,9 @@ class Base(DeclarativeBase):
     pass
 
 
+from app.database import models as models  # noqa: E402,F401
+
+
 engine = create_async_engine(
     settings.database_url,
     pool_pre_ping=True,
@@ -54,6 +57,9 @@ class DatabaseManager:
     ) -> None:
         self.session = session
         self.session_maker = session_maker
+        from app.database.repository import EventPaymentActivityRepository
+
+        self.event_payment_activity = EventPaymentActivityRepository(session)
 
     @asynccontextmanager
     async def transaction(self) -> AsyncGenerator["DatabaseManager", None]:
