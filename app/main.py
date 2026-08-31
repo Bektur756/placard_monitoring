@@ -1,6 +1,8 @@
-from fastapi import FastAPI
 from contextlib import asynccontextmanager
-from app.api import api_router
+
+from fastapi import FastAPI
+
+from app.api.router import api_router
 from app.config.settings import settings
 from app.database.db import close_db, init_db
 from app.lifespan_tasks.payment_activity_ws_worker import payment_activity_ws_worker

@@ -1,9 +1,8 @@
 import asyncio
 import logging
 
-from app.queues import purchase_aggregate_queue_hub
-from app.queues.purchase_aggregates import PurchaseAggregateBatch
-from app.websocket import payment_activity_websocket_manager
+from app.queues.purchase_aggregates import PurchaseAggregateBatch, purchase_aggregate_queue_hub
+from app.websocket.payment_activity import payment_activity_websocket_manager
 
 logger = logging.getLogger(__name__)
 
@@ -14,10 +13,14 @@ class PaymentActivityWebSocketWorker:
         self.queue: asyncio.Queue[PurchaseAggregateBatch] | None = None
 
     def start(self) -> None:
-        self.queue = purchase_aggregate_queue_hub.subscribe()
-        self.task = asyncio.create_task(self.run())
+        if self.task is None:
+            self.queue = purchase_aggregate_queue_hub.subscribe()
+            self.task = asyncio.create_task(self.run())
 
     async def stop(self) -> None:
+        if self.task is None:
+            return
+
         self.task.cancel()
         try:
             await self.task

@@ -8,7 +8,7 @@ from pydantic import ValidationError
 
 from app.config.settings import settings
 from app.database.db import database
-from app.queues import purchase_aggregate_queue_hub
+from app.queues.purchase_aggregates import purchase_aggregate_queue_hub
 from app.schemas.payments import EventPaymentActivityAggregate, PurchaseEventMessage
 
 

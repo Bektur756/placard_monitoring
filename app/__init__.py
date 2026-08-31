@@ -1,1 +1,0 @@
-"""Placard Monitoring application package."""

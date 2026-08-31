@@ -1,6 +1,6 @@
 from fastapi import APIRouter, WebSocket, WebSocketDisconnect
 from app.config.settings import settings
-from app.websocket import payment_activity_websocket_manager
+from app.websocket.payment_activity import payment_activity_websocket_manager
 
 
 api_router = APIRouter()

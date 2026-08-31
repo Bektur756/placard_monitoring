@@ -25,6 +25,3 @@ class EventPaymentActivityRepository(BaseRepository):
             EventPaymentActivity(batch_id=batch_id, **item.model_dump())
             for item in items
         )
-
-
-__all__ = ["BaseRepository", "EventPaymentActivityRepository"]
